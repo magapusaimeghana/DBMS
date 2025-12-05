@@ -1,0 +1,10 @@
+CREATE TABLE users(
+    id INT PRIMARY KEY,
+    name VARCHAR(50),
+    age INT
+);
+INSERT INTO users VALUES(1,'VIRAT',36);
+INSERT INTO users VALUES(2,'ROHIT',37);
+INSERT INTO users VALUES(3,'ASHWIN',40);
+SELECT * FROM users;
+DROP TABLE users;
